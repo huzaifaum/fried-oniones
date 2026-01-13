@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Golden Crunch Fried Onions</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/icons/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="onion-icon">
+                <i class="fas fa-layer-group"></i>
+            </div>
+            <h2>Golden Crunch</h2>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">Golden Crunch</span>
+                        <span class="logo-sub">Fried Onions</span>
+                    </div>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link active">About Us</a></li>
+                        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                        <li class="nav-item"><a href="order.html" class="nav-link">Request Quote</a></li>
+                        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                    
+                    <div class="nav-cta">
+                        <a href="order.html" class="btn btn-primary">
+                            <span>Order Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="nav-toggle" id="navToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <h1 class="page-title">About Golden Crunch</h1>
+                <p class="page-subtitle">Premium fried onion manufacturing since 1995</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>About Us</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Story -->
+    <section class="section company-story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text" data-aos="fade-right">
+                    <h2 class="section-title">Our Story</h2>
+                    <p class="story-description">
+                        Founded in 1995 by culinary enthusiast Robert Johnson, Golden Crunch began as a small 
+                        family-owned operation with a simple mission: to create the perfect fried onion. 
+                        What started as a local supplier for restaurants has grown into an international 
+                        leader in premium fried onion manufacturing.
+                    </p>
+                    <p class="story-description">
+                        Through decades of innovation, we've perfected our frying techniques, developed 
+                        proprietary equipment, and built relationships with onion farmers worldwide to 
+                        ensure consistent quality and flavor in every batch.
+                    </p>
+                    
+                    <div class="story-stats">
+                        <div class="story-stat">
+                            <h3 class="stat-number">28<span>+</span></h3>
+                            <p class="stat-label">Years of Excellence</p>
+                        </div>
+                        <div class="story-stat">
+                            <h3 class="stat-number">50<span>+</span></h3>
+                            <p class="stat-label">Countries Served</p>
+                        </div>
+                        <div class="story-stat">
+                            <h3 class="stat-number">5<span>M+</span></h3>
+                            <p class="stat-label">Kilos Produced Annually</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="story-image" data-aos="fade-left">
+                    <div class="image-placeholder large">
+                        <i class="fas fa-history"></i>
+                        <span>Our journey since 1995</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="section mission-vision bg-light">
+        <div class="container">
+            <div class="mission-vision-grid">
+                <div class="mission-card" data-aos="fade-up">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3 class="card-title">Our Mission</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            To produce the world's finest fried onions by combining traditional 
+                            craftsmanship with modern technology, while maintaining sustainable 
+                            practices and supporting local farming communities.
+                        </p>
+                        <ul class="mission-list">
+                            <li><i class="fas fa-check"></i> Uncompromising quality standards</li>
+                            <li><i class="fas fa-check"></i> Sustainable sourcing & production</li>
+                            <li><i class="fas fa-check"></i> Customer-centric innovation</li>
+                            <li><i class="fas fa-check"></i> Global accessibility</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="vision-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-header">
+                        <div class="card-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 class="card-title">Our Vision</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            To be the globally recognized benchmark for premium fried onions, 
+                            inspiring culinary creativity and elevating dishes in kitchens 
+                            and restaurants around the world.
+                        </p>
+                        <ul class="vision-list">
+                            <li><i class="fas fa-rocket"></i> Expand to 75+ countries by 2025</li>
+                            <li><i class="fas fa-leaf"></i> Achieve carbon-neutral production by 2026</li>
+                            <li><i class="fas fa-seedling"></i> Develop 5 new innovative products</li>
+                            <li><i class="fas fa-handshake"></i> Partner with 1000+ new clients</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="section timeline-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Our Journey</h2>
+                <p class="section-subtitle">Milestones in fried onion excellence</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-year">1995</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Founding of Golden Crunch</h3>
+                        <p class="timeline-description">
+                            Robert Johnson starts small-scale production supplying local restaurants 
+                            with handmade fried onions.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-year">2002</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">First Factory Establishment</h3>
+                        <p class="timeline-description">
+                            Opening of our first dedicated facility with semi-automated production lines, 
+                            increasing capacity tenfold.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-year">2010</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">International Expansion</h3>
+                        <p class="timeline-description">
+                            First exports to European markets and certification with ISO 22000 
+                            food safety standards.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-year">2018</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">New State-of-the-Art Facility</h3>
+                        <p class="timeline-description">
+                            Opening of our current 50,000 sq. ft. fully automated facility with 
+                            advanced quality control laboratory.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">50 Countries Served</h3>
+                        <p class="timeline-description">
+                            Milestone of serving clients in 50 countries worldwide with our 
+                            premium fried onion products.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section team-section bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Meet Our Leadership</h2>
+                <p class="section-subtitle">Experienced professionals dedicated to quality</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Robert Johnson</h3>
+                        <p class="team-title">Founder & CEO</p>
+                        <p class="team-bio">
+                            With over 30 years in food production, Robert's passion for perfect 
+                            fried onions drives our company's vision.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Dr. Sarah Miller</h3>
+                        <p class="team-title">Quality Control Director</p>
+                        <p class="team-bio">
+                            Food scientist with 15 years experience ensuring every batch meets 
+                            our exacting standards.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-cog"></i>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3 class="team-name">Michael Chen</h3>
+                        <p class="team-title">Operations Director</p>
+                        <p class="team-bio">
+                            Oversees our state-of-the-art production facility with focus on 
+                            efficiency and sustainability.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section certifications">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Certifications & Standards</h2>
+                <p class="section-subtitle">Committed to the highest quality and safety standards</p>
+            </div>
+            
+            <div class="cert-grid">
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="cert-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="cert-title">ISO 22000 Certified</h3>
+                    <p class="cert-description">
+                        International standard for food safety management systems throughout the food chain.
+                    </p>
+                </div>
+                
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="cert-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="cert-title">HACCP Certified</h3>
+                    <p class="cert-description">
+                        Hazard Analysis and Critical Control Points system for food safety.
+                    </p>
+                </div>
+                
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="cert-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="cert-title">Sustainably Sourced</h3>
+                    <p class="cert-description">
+                        Partnership with local farmers practicing sustainable agriculture.
+                    </p>
+                </div>
+                
+                <div class="cert-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="cert-icon">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="cert-title">Global Export Standards</h3>
+                    <p class="cert-description">
+                        Compliant with international export regulations for food products.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2 class="cta-title">Partner With Us</h2>
+                <p class="cta-description">
+                    Join our global network of satisfied clients. Experience the Golden Crunch difference.
+                </p>
+                
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">
+                        <span>Contact Us</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="order.html" class="btn btn-secondary btn-large">
+                        <span>Request Quote</span>
+                        <i class="fas fa-file-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">Golden Crunch</span>
+                            <span class="logo-sub">Fried Onions</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">
+                        Premium fried onion manufacturer since 1995. We supply restaurants, 
+                        food manufacturers, and bulk buyers worldwide with the highest quality 
+                        crispy fried onions.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col footer-links">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="order.html">Request Quote</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-products">
+                    <h3 class="footer-title">Our Products</h3>
+                    <ul class="footer-list">
+                        <li><a href="products.html#rings">Golden Crispy Rings</a></li>
+                        <li><a href="products.html#flakes">Spicy Crunch Flakes</a></li>
+                        <li><a href="products.html#french">Premium French Fried</a></li>
+                        <li><a href="products.html">All Products</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-contact">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Food Industry Park, Onion City, OC 12345</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>sales@goldencrunch.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Fri: 8:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2023 Golden Crunch Fried Onions. All Rights Reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script src="animations.js"></script>
+    
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 1000,
+            once: false,
+            offset: 100
+        });
+    </script>
+</body>
+</html>

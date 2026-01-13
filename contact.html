@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Golden Crunch Fried Onions</title>
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/icons/favicon.ico" type="image/x-icon">
+</head>
+<body>
+     <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="onion-icon">
+                <i class="fas fa-layer-group"></i>
+            </div>
+            <h2>Golden Crunch</h2>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">Golden Crunch</span>
+                        <span class="logo-sub">Fried Onions</span>
+                    </div>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                        <li class="nav-item"><a href="order.html" class="nav-link">Request Quote</a></li>
+                        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                    
+                    <div class="nav-cta">
+                        <a href="order.html" class="btn btn-primary">
+                            <span>Order Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="nav-toggle" id="navToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+<!-- Preloader (same as index.html) -->
+    
+    <!-- Header & Navigation (same as index.html) -->
+    
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <h1 class="page-title">Contact Us</h1>
+                <p class="page-subtitle">Get in touch with our sales team</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Contact</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="section contact-info-section">
+        <div class="container">
+            <div class="contact-header" data-aos="fade-up">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">We're here to help with your fried onion needs</p>
+            </div>
+            
+            <div class="contact-info-grid">
+                <div class="contact-info-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Visit Our Factory</h3>
+                    <p>123 Food Industry Park<br>Onion City, OC 12345<br>United States</p>
+                    <a href="#" class="contact-link">
+                        <span>Get Directions</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="contact-info-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Call Us</h3>
+                    <p>+1 (555) 123-4567<br>Mon-Fri: 8:00 AM - 6:00 PM EST</p>
+                    <a href="tel:+15551234567" class="contact-link">
+                        <span>Call Now</span>
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+                
+                <div class="contact-info-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Us</h3>
+                    <p>sales@goldencrunch.com<br>info@goldencrunch.com</p>
+                    <a href="mailto:sales@goldencrunch.com" class="contact-link">
+                        <span>Send Email</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+                
+                <div class="contact-info-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>+1 (555) 123-4567<br>Quick responses for business inquiries</p>
+                    <button id="whatsapp-btn" class="contact-link">
+                        <span>Message on WhatsApp</span>
+                        <i class="fab fa-whatsapp"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map -->
+    <section class="section contact-form-map">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-form-container" data-aos="fade-right">
+                    <h2 class="section-title">Send Us a Message</h2>
+                    <p class="section-subtitle">We'll respond within 24 hours</p>
+                    
+                    <form id="contact-form" class="animated-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name *</label>
+                                <input type="text" id="contact-name" name="name" required placeholder="Your name">
+                                <div class="form-icon">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-email">Email Address *</label>
+                                <input type="email" id="contact-email" name="email" required placeholder="Your email">
+                                <div class="form-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-phone">Phone Number</label>
+                                <input type="tel" id="contact-phone" name="phone" placeholder="Your phone number">
+                                <div class="form-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-company">Company</label>
+                                <input type="text" id="contact-company" name="company" placeholder="Your company">
+                                <div class="form-icon">
+                                    <i class="fas fa-building"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-subject">Subject *</label>
+                            <select id="contact-subject" name="subject" required>
+                                <option value="">Select Subject</option>
+                                <option value="quote">Request Quote</option>
+                                <option value="samples">Request Samples</option>
+                                <option value="custom">Custom Order Inquiry</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                            <div class="form-icon">
+                                <i class="fas fa-comment"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" name="message" rows="5" required placeholder="How can we help you?"></textarea>
+                            <div class="form-icon textarea-icon">
+                                <i class="fas fa-edit"></i>
+                            </div>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="contact-map-container" data-aos="fade-left">
+                    <div class="map-header">
+                        <h3>Find Us Here</h3>
+                        <p>Visit our manufacturing facility</p>
+                    </div>
+                    
+                    <div id="map" class="map-placeholder">
+                        <div class="map-overlay">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <h4>Our Location</h4>
+                            <p>123 Food Industry Park, Onion City</p>
+                            <button class="btn btn-outline view-map-btn">
+                                <span>View on Google Maps</span>
+                                <i class="fas fa-external-link-alt"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="business-hours">
+                        <h4>Business Hours</h4>
+                        <ul>
+                            <li>
+                                <span>Monday - Friday</span>
+                                <span>8:00 AM - 6:00 PM</span>
+                            </li>
+                            <li>
+                                <span>Saturday</span>
+                                <span>9:00 AM - 1:00 PM</span>
+                            </li>
+                            <li>
+                                <span>Sunday</span>
+                                <span>Closed</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sales Team -->
+    <section class="section sales-team bg-light">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Our Sales Team</h2>
+                <p class="section-subtitle">Dedicated professionals ready to assist you</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-member" data-aos="fade-up" data-aos-delay="100">
+                    <div class="member-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>John Anderson</h3>
+                        <p class="member-title">Sales Director</p>
+                        <p class="member-contact">
+                            <i class="fas fa-phone"></i> +1 (555) 123-4567<br>
+                            <i class="fas fa-envelope"></i> john@goldencrunch.com
+                        </p>
+                        <p class="member-region">North America & Europe</p>
+                    </div>
+                </div>
+                
+                <div class="team-member" data-aos="fade-up" data-aos-delay="200">
+                    <div class="member-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Maria Garcia</h3>
+                        <p class="member-title">Key Accounts Manager</p>
+                        <p class="member-contact">
+                            <i class="fas fa-phone"></i> +1 (555) 123-4568<br>
+                            <i class="fas fa-envelope"></i> maria@goldencrunch.com
+                        </p>
+                        <p class="member-region">Asia & Middle East</p>
+                    </div>
+                </div>
+                
+                <div class="team-member" data-aos="fade-up" data-aos-delay="300">
+                    <div class="member-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>David Wilson</h3>
+                        <p class="member-title">Customer Support</p>
+                        <p class="member-contact">
+                            <i class="fas fa-phone"></i> +1 (555) 123-4569<br>
+                            <i class="fas fa-envelope"></i> david@goldencrunch.com
+                        </p>
+                        <p class="member-region">Global Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section contact-faq">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Common Questions</h2>
+                <p class="section-subtitle">Quick answers to frequent inquiries</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item" data-aos="fade-up">
+                    <div class="faq-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <div class="faq-content">
+                        <h3>What are your shipping options?</h3>
+                        <p>We offer various shipping methods including air freight, sea freight, and express courier. Delivery times vary by destination (7-30 days).</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <div class="faq-content">
+                        <h3>Can I request product samples?</h3>
+                        <p>Yes, we provide samples for qualified business inquiries. Contact our sales team to request samples of our fried onion products.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <div class="faq-content">
+                        <h3>Do you offer factory tours?</h3>
+                        <p>Yes, we welcome serious buyers for factory tours. Please contact us in advance to schedule a visit to our manufacturing facility.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <div class="faq-content">
+                        <h3>What are your payment terms?</h3>
+                        <p>We offer flexible payment terms including T/T, L/C, and credit terms for established customers. Details are provided with each quotation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Immediate Assistance -->
+    <section class="section immediate-assistance">
+        <div class="container">
+            <div class="assistance-content" data-aos="fade-up">
+                <div class="assistance-text">
+                    <h2 class="section-title">Need Immediate Assistance?</h2>
+                    <p class="section-description">
+                        For urgent inquiries, call our sales hotline or use WhatsApp for quick responses.
+                    </p>
+                    
+                    <div class="assistance-buttons">
+                        <a href="tel:+15551234567" class="btn btn-primary btn-large">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>Call Now: +1 (555) 123-4567</span>
+                        </a>
+                        <button id="whatsapp-btn-2" class="btn btn-secondary btn-large">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>Message on WhatsApp</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="assistance-image" data-aos="fade-left">
+                    <div class="image-placeholder">
+                        <i class="fas fa-headset"></i>
+                        <span>24/7 Customer Support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+ <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">Golden Crunch</span>
+                            <span class="logo-sub">Fried Onions</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">
+                        Premium fried onion manufacturer since 1995. We supply restaurants, 
+                        food manufacturers, and bulk buyers worldwide with the highest quality 
+                        crispy fried onions.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col footer-links">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="order.html">Request Quote</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-products">
+                    <h3 class="footer-title">Our Products</h3>
+                    <ul class="footer-list">
+                        <li><a href="products.html#rings">Golden Crispy Rings</a></li>
+                        <li><a href="products.html#flakes">Spicy Crunch Flakes</a></li>
+                        <li><a href="products.html#french">Premium French Fried</a></li>
+                        <li><a href="products.html">All Products</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-contact">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Food Industry Park, Onion City, OC 12345</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>sales@goldencrunch.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Fri: 8:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2023 Golden Crunch Fried Onions. All Rights Reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer (same as index.html) -->
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script src="animations.js"></script>
+    
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false,
+            offset: 100
+        });
+        
+        // WhatsApp button
+        document.getElementById('whatsapp-btn-2')?.addEventListener('click', function() {
+            const phoneNumber = '+1234567890';
+            const message = 'Hello, I would like to inquire about Golden Crunch Fried Onions.';
+            const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        });
+        
+        // View map button
+        document.querySelector('.view-map-btn')?.addEventListener('click', function() {
+            const address = encodeURIComponent('123 Food Industry Park, Onion City, OC 12345');
+            window.open(`https://www.google.com/maps/search/?api=1&query=${address}`, '_blank');
+        });
+        
+        // Contact form submission
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Show loading state
+                const submitBtn = this.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerHTML;
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+                submitBtn.disabled = true;
+                
+                // Simulate form submission
+                setTimeout(function() {
+                    // Show success message
+                    const successMessage = document.createElement('div');
+                    successMessage.className = 'success-message';
+                    successMessage.innerHTML = `
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Message Sent Successfully!</h3>
+                        <p>Thank you for contacting us. We'll respond within 24 hours.</p>
+                        <button class="btn btn-primary close-message">OK</button>
+                    `;
+                    
+                    successMessage.style.cssText = `
+                        position: fixed;
+                        top: 50%;
+                        left: 50%;
+                        transform: translate(-50%, -50%);
+                        background: white;
+                        padding: 2rem;
+                        border-radius: var(--radius-lg);
+                        box-shadow: var(--shadow-xl);
+                        z-index: 10000;
+                        text-align: center;
+                        max-width: 400px;
+                        width: 90%;
+                    `;
+                    
+                    document.body.appendChild(successMessage);
+                    
+                    // Close message button
+                    successMessage.querySelector('.close-message').addEventListener('click', function() {
+                        successMessage.remove();
+                        document.body.style.overflow = '';
+                    });
+                    
+                    // Reset form
+                    contactForm.reset();
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                }, 1500);
+            });
+        }
+        
+        // Add animation to form elements
+        const formGroups = document.querySelectorAll('#contact-form .form-group');
+        formGroups.forEach((group, index) => {
+            group.style.animationDelay = `${index * 100}ms`;
+        });
+    </script>
+</body>
+</html>

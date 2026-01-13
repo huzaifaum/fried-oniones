@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Golden Crunch Fried Onions</title>
+    
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/icons/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="onion-icon">
+                <i class="fas fa-layer-group"></i>
+            </div>
+            <h2>Golden Crunch</h2>
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">Golden Crunch</span>
+                        <span class="logo-sub">Fried Onions</span>
+                    </div>
+                </a>
+                
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                        <li class="nav-item"><a href="order.html" class="nav-link">Request Quote</a></li>
+                        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                    
+                    <div class="nav-cta">
+                        <a href="order.html" class="btn btn-primary">
+                            <span>Order Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="nav-toggle" id="navToggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header><!-- Preloader (same as index.html) -->
+    
+    <!-- Header & Navigation (same as index.html) -->
+    
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="page-header-content" data-aos="fade-up">
+                <h1 class="page-title">Gallery</h1>
+                <p class="page-subtitle">Explore our factory, products, and process</p>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Gallery</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="section gallery-filter-section">
+        <div class="container">
+            <div class="gallery-header" data-aos="fade-up">
+                <h2 class="section-title">Our Visual Journey</h2>
+                <p class="section-subtitle">From fresh onions to crispy perfection</p>
+            </div>
+            
+            <div class="gallery-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="factory">Factory</button>
+                <button class="filter-btn" data-filter="products">Products</button>
+                <button class="filter-btn" data-filter="process">Process</button>
+                <button class="filter-btn" data-filter="packaging">Packaging</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masonry Gallery -->
+    <section class="section gallery-section">
+        <div class="container">
+            <div class="masonry-grid">
+                <!-- Factory Images -->
+                <div class="gallery-item masonry-item" data-category="factory" data-aos="fade-up">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-industry"></i>
+                            <span>Modern Manufacturing Facility</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>State-of-the-Art Factory</h3>
+                        <p>Our 50,000 sq. ft. automated production facility</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="process" data-aos="fade-up">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-utensils"></i>
+                            <span>Onion Preparation Area</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Onion Preparation</h3>
+                        <p>Fresh onions being sorted and prepared for processing</p>
+                    </div>
+                </div>
+                
+                <!-- Product Images -->
+                <div class="gallery-item masonry-item" data-category="products" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-star"></i>
+                            <span>Golden Crispy Rings</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Golden Crispy Rings</h3>
+                        <p>Perfectly formed onion rings with uniform crispness</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="process" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-fire"></i>
+                            <span>Frying Process</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Precision Frying</h3>
+                        <p>State-of-the-art frying technology for consistent quality</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="factory" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-vial"></i>
+                            <span>Quality Control Lab</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Quality Laboratory</h3>
+                        <p>Every batch tested for taste, texture, and safety</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="packaging" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-box"></i>
+                            <span>Automated Packaging</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Automated Packaging</h3>
+                        <p>High-speed packaging lines for efficiency</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="products" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-crown"></i>
+                            <span>Premium French Fried</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Premium French Fried</h3>
+                        <p>Classic thinly sliced fried onions</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="factory" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-robot"></i>
+                            <span>Automated Production</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Automated Production Line</h3>
+                        <p>Robotic systems ensuring consistency</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="packaging" data-aos="fade-up" data-aos-delay="400">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-shipping-fast"></i>
+                            <span>Shipping & Logistics</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Ready for Shipment</h3>
+                        <p>Pallets of premium fried onions ready for global delivery</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="products" data-aos="fade-up" data-aos-delay="400">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-gem"></i>
+                            <span>Gourmet Shallot Crisps</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Gourmet Shallot Crisps</h3>
+                        <p>Luxury crispy shallots for premium applications</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="process" data-aos="fade-up" data-aos-delay="500">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-seedling"></i>
+                            <span>Raw Material Inspection</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Fresh Onion Selection</h3>
+                        <p>Only the finest onions are selected for production</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item masonry-item" data-category="factory" data-aos="fade-up" data-aos-delay="500">
+                    <div class="gallery-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-users"></i>
+                            <span>Our Quality Team</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption">
+                        <h3>Quality Assurance Team</h3>
+                        <p>Dedicated professionals ensuring product excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Tour -->
+    <section class="section video-tour bg-light">
+        <div class="container">
+            <div class="video-tour-content" data-aos="fade-up">
+                <div class="video-tour-text">
+                    <h2 class="section-title">Factory Virtual Tour</h2>
+                    <p class="section-description">
+                        Take a virtual tour of our state-of-the-art fried onion manufacturing facility. 
+                        See our advanced equipment, hygiene standards, and production process in action.
+                    </p>
+                    
+                    <div class="tour-features">
+                        <div class="tour-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fully automated production lines</span>
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>ISO 22000 certified facility</span>
+                        </div>
+                        <div class="tour-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Sustainable manufacturing practices</span>
+                        </div>
+                    </div>
+                    
+                    <a href="contact.html" class="btn btn-primary">
+                        <span>Schedule In-Person Tour</span>
+                        <i class="fas fa-calendar-alt"></i>
+                    </a>
+                </div>
+                
+                <div class="video-tour-player" data-aos="fade-left">
+                    <div class="video-placeholder">
+                        <div class="play-button">
+                            <i class="fas fa-play"></i>
+                        </div>
+                        <div class="video-overlay">
+                            <h3>Golden Crunch Factory Tour</h3>
+                            <p>Click to watch our manufacturing process</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2 class="cta-title">Ready to See Our Products in Person?</h2>
+                <p class="cta-description">
+                    Request samples or schedule a factory visit to experience our quality firsthand.
+                </p>
+                
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">
+                        <span>Request Samples</span>
+                        <i class="fas fa-box-open"></i>
+                    </a>
+                    <a href="order.html" class="btn btn-secondary btn-large">
+                        <span>Request Quote</span>
+                        <i class="fas fa-file-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col footer-about">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-layer-group"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-main">Golden Crunch</span>
+                            <span class="logo-sub">Fried Onions</span>
+                        </div>
+                    </a>
+                    <p class="footer-description">
+                        Premium fried onion manufacturer since 1995. We supply restaurants, 
+                        food manufacturers, and bulk buyers worldwide with the highest quality 
+                        crispy fried onions.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col footer-links">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-list">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="order.html">Request Quote</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-products">
+                    <h3 class="footer-title">Our Products</h3>
+                    <ul class="footer-list">
+                        <li><a href="products.html#rings">Golden Crispy Rings</a></li>
+                        <li><a href="products.html#flakes">Spicy Crunch Flakes</a></li>
+                        <li><a href="products.html#french">Premium French Fried</a></li>
+                        <li><a href="products.html">All Products</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col footer-contact">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123 Food Industry Park, Onion City, OC 12345</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <span>sales@goldencrunch.com</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock"></i>
+                            <span>Mon-Fri: 8:00 AM - 6:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2023 Golden Crunch Fried Onions. All Rights Reserved.</p>
+                </div>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Footer (same as index.html) -->
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="main.js"></script>
+    <script src="animations.js"></script>
+    
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false,
+            offset: 100
+        });
+        
+        // Gallery filter
+        const filterButtons = document.querySelectorAll('.gallery-filter .filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                const filterValue = this.getAttribute('data-filter');
+                
+                // Show/hide gallery items based on filter
+                galleryItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                        item.style.display = 'block';
+                        setTimeout(() => {
+                            item.style.opacity = '1';
+                            item.style.transform = 'scale(1)';
+                        }, 10);
+                    } else {
+                        item.style.opacity = '0';
+                        item.style.transform = 'scale(0.8)';
+                        setTimeout(() => {
+                            item.style.display = 'none';
+                        }, 300);
+                    }
+                });
+                
+                // Reinitialize masonry layout after filter
+                setTimeout(() => {
+                    if (typeof Masonry !== 'undefined') {
+                        masonry.layout();
+                    }
+                }, 350);
+            });
+        });
+        
+        // Video player
+        const playButton = document.querySelector('.play-button');
+        if (playButton) {
+            playButton.addEventListener('click', function() {
+                const videoModal = document.createElement('div');
+                videoModal.className = 'video-modal';
+                videoModal.innerHTML = `
+                    <div class="modal-content">
+                        <span class="modal-close">&times;</span>
+                        <div class="video-container">
+                            <div class="video-placeholder-modal">
+                                <i class="fas fa-play-circle"></i>
+                                <p>Factory Tour Video Coming Soon</p>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                
+                document.body.appendChild(videoModal);
+                document.body.style.overflow = 'hidden';
+                
+                // Close modal
+                videoModal.querySelector('.modal-close').addEventListener('click', function() {
+                    videoModal.remove();
+                    document.body.style.overflow = '';
+                });
+                
+                videoModal.addEventListener('click', function(e) {
+                    if (e.target === videoModal) {
+                        videoModal.remove();
+                        document.body.style.overflow = '';
+                    }
+                });
+            });
+        }
+        
+        // Initialize masonry grid
+        document.addEventListener('DOMContentLoaded', function() {
+            // Masonry layout
+            const grid = document.querySelector('.masonry-grid');
+            if (grid) {
+                // Add CSS for masonry
+                const style = document.createElement('style');
+                style.textContent = `
+                    .masonry-grid {
+                        column-count: 3;
+                        column-gap: 20px;
+                    }
+                    
+                    .masonry-item {
+                        break-inside: avoid;
+                        margin-bottom: 20px;
+                        transition: all 0.3s ease;
+                    }
+                    
+                    @media (max-width: 992px) {
+                        .masonry-grid {
+                            column-count: 2;
+                        }
+                    }
+                    
+                    @media (max-width: 576px) {
+                        .masonry-grid {
+                            column-count: 1;
+                        }
+                    }
+                `;
+                document.head.appendChild(style);
+            }
+        });
+    </script>
+</body>
+</html>
